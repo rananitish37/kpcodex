@@ -13,10 +13,6 @@ const SyllabusContent = ({ activeModule }) => {
                 'Core Structure: Understanding <!DOCTYPE html>, <html>, <head>, and <body> tags.'
               ] 
             },
-            { day: 'Semantic Elements', tasks: ['Using <header>, <main>, <footer>, and <article> for accessibility.', 'Why it matters: Better SEO and screen reader support.'] },
-            { day: 'Text & Lists', tasks: ['Headings (h1-h6), Paragraphs, and Span vs Div.', 'Ordered and Unordered lists.'] },
-            { day: 'Media & Links', tasks: ['The <a> tag and attributes (href, target).', 'Embedding images with <img> and alt text.'] },
-            { day: 'Forms & Inputs', tasks: ['Creating user inputs with <form>, <input>, <label>, and <button>.'] }
           ],
           project: {
             name: 'The "About Me" Resume',
@@ -24,8 +20,8 @@ const SyllabusContent = ({ activeModule }) => {
             demo: '#', code: '#'
           },
           resources: [
-            { name: 'MDN: Introduction to HTML', url: '#' },
-            { name: 'W3Schools HTML Tutorial', url: '#' }
+            { name: 'Technical Thapa', url: 'https://youtu.be/5ccq_nLHneE?si=2Cgh4YNJ5M_NFiHj' },
+            { name: 'W3Schools HTML Tutorial', url: 'https://www.w3schools.com/html/default.asp' }
           ]
         },
       
@@ -42,10 +38,6 @@ const SyllabusContent = ({ activeModule }) => {
                 'Three ways to add CSS: Inline, Internal, and External stylesheets.'
               ] 
             },
-            { day: 'The Box Model', tasks: ['Visualizing Content, Padding, Border, and Margin.', 'Box-sizing: border-box logic.'] },
-            { day: 'Colors & Backgrounds', tasks: ['Hex, RGB, and HSL color systems.', 'Background images and gradients.'] },
-            { day: 'Typography', tasks: ['Font-family, font-size, line-height, and importing Google Fonts.'] },
-            { day: 'Selectors & Specificity', tasks: ['Class vs ID selectors.', 'Understanding the "Cascade" (which style wins?).'] }
           ],
           project: {
             name: 'Styled Landing Page',
@@ -65,9 +57,7 @@ const SyllabusContent = ({ activeModule }) => {
           breakdown: [
             { day: 'Flexbox Deep Dive', tasks: ['Parent properties: justify-content, align-items, flex-direction.', 'Child properties: flex-grow, flex-shrink.'] },
             { day: 'CSS Grid Basics', tasks: ['Defining grid-template-columns and rows.', 'Grid-gap and fractional units (fr).'] },
-            { day: 'Responsive Design', tasks: ['Media Queries: Making websites look good on mobile, tablet, and desktop.', 'Mobile-first workflow.'] },
-            { day: 'CSS Variables', tasks: ['Creating a design system with --main-color: #hex.'] },
-            { day: 'Transitions & Hover', tasks: ['Adding smooth animations to buttons and links.'] }
+            
           ],
           project: {
             name: 'Multi-column Dashboard',
@@ -87,9 +77,6 @@ const SyllabusContent = ({ activeModule }) => {
           breakdown: [
             { day: 'Planning the Build', tasks: ['Wireframing your project.', 'Setting up the file structure and global CSS variables.'] },
             { day: 'Component Development', tasks: ['Building a responsive navigation bar.', 'Creating reusable card components.'] },
-            { day: 'Content Integration', tasks: ['Writing clean, semantic HTML for all sections.'] },
-            { day: 'Refining & Polishing', tasks: ['Adding micro-interactions and animations.', 'Checking browser compatibility.'] },
-            { day: 'Deployment Basics', tasks: ['Hosting your site on GitHub Pages or Vercel.'] }
           ],
           project: {
             name: 'Premium Portfolio Website',
@@ -100,7 +87,395 @@ const SyllabusContent = ({ activeModule }) => {
             { name: 'Web Dev Checklist', url: '#' },
             { name: 'Frontend Mentor Challenges', url: '#' }
           ]
-        }
+        },
+
+        'front-end02-week1': {
+          category: 'Javascript Fundamentals',
+          week: 'Week 1',
+          description: 'HTML (HyperText Markup Language) is the standard markup language for documents designed to be displayed in a web browser. It defines the structure and meaning of web content using "tags".',
+          breakdown: [
+            { 
+              day: 'Introduction to HTML', 
+              tasks: [
+                'Definition: HTML is the skeleton of a webpage. It uses elements to wrap content like text, images, and links.', 
+                'How it works: The browser reads the HTML file and renders it into a visual webpage.',
+                'Core Structure: Understanding <!DOCTYPE html>, <html>, <head>, and <body> tags.'
+              ] 
+            },
+          ],
+          project: {
+            name: 'The "About Me" Resume',
+            desc: 'Build a purely structural personal resume page using every semantic HTML tag learned this week. No CSS allowed yet!',
+            demo: '#', code: '#'
+          },
+          resources: [
+            { name: 'Technical Thapa', url: 'https://youtu.be/5ccq_nLHneE?si=2Cgh4YNJ5M_NFiHj' },
+            { name: 'W3Schools HTML Tutorial', url: 'https://www.w3schools.com/html/default.asp' }
+          ]
+        },
+      
+        'front-end02-week2': {
+          category: 'Javascript in dept',
+          week: 'Week 2',
+          description: 'CSS (Cascading Style Sheets) is used to style and layout web pages — for example, to alter the font, color, size, and spacing of your content.',
+          breakdown: [
+            { 
+              day: 'CSS Core Concepts', 
+              tasks: [
+                'Definition: CSS describes how HTML elements are to be displayed on screen.', 
+                'How it works: Selectors target HTML tags, and declarations (properties/values) apply the styles.',
+                'Three ways to add CSS: Inline, Internal, and External stylesheets.'
+              ] 
+            },
+          ],
+          project: {
+            name: 'Styled Landing Page',
+            desc: 'Take your HTML resume from Week 1 and transform it into a professional-looking landing page using external CSS.',
+            demo: '#', code: '#'
+          },
+          resources: [
+            { name: 'CSS Tricks: The Box Model', url: '#' },
+            { name: 'Interactive CSS Grid Guide', url: '#' }
+          ]
+        },
+      
+        'front-end02-week3': {
+          category: 'Advanced Javascript',
+          week: 'Week 3',
+          description: 'Mastering modern layout techniques like Flexbox and CSS Grid to create complex, responsive web designs.',
+          breakdown: [
+            { day: 'Flexbox Deep Dive', tasks: ['Parent properties: justify-content, align-items, flex-direction.', 'Child properties: flex-grow, flex-shrink.'] },
+            { day: 'CSS Grid Basics', tasks: ['Defining grid-template-columns and rows.', 'Grid-gap and fractional units (fr).'] },
+            
+          ],
+          project: {
+            name: 'Multi-column Dashboard',
+            desc: 'Build a complex admin dashboard layout that responds to different screen sizes using a mix of Flex and Grid.',
+            demo: '#', code: '#'
+          },
+          resources: [
+            { name: 'Flexbox Froggy Game', url: '#' },
+            { name: 'Grid Garden Game', url: '#' }
+          ]
+        },
+
+        'front-end02-week4': {
+          category: 'Capstone Project',
+          week: 'Week 4',
+          description: 'Combining all HTML structure, CSS styling, and Responsive Design skills to build a production-ready project.',
+          breakdown: [
+            { day: 'Planning the Build', tasks: ['Wireframing your project.', 'Setting up the file structure and global CSS variables.'] },
+            { day: 'Component Development', tasks: ['Building a responsive navigation bar.', 'Creating reusable card components.'] },
+          ],
+          project: {
+            name: 'Premium Portfolio Website',
+            desc: 'Final Project: A full-page, multi-section personal portfolio including a Home, About, Projects, and Contact section.',
+            demo: '#', code: '#'
+          },
+          resources: [
+            { name: 'Web Dev Checklist', url: '#' },
+            { name: 'Frontend Mentor Challenges', url: '#' }
+          ]
+        },
+
+        'front-end03-week1': {
+          category: 'Comming soon',
+          week: '',
+            description: '',
+            breakdown: [
+              { day: '', tasks: [''] },
+              { day: '', tasks: [''] },
+            ],
+            project: {
+              name: '',
+              desc: '',
+              demo: '#', code: '#'
+            },
+            resources: [
+              { name: '', url: '#' },
+              { name: '', url: '#' }
+            ]
+          // week: 'Week 1',
+          // description: 'HTML (HyperText Markup Language) is the standard markup language for documents designed to be displayed in a web browser. It defines the structure and meaning of web content using "tags".',
+          // breakdown: [
+          //   { 
+          //     day: 'Introduction to HTML', 
+          //     tasks: [
+          //       'Definition: HTML is the skeleton of a webpage. It uses elements to wrap content like text, images, and links.', 
+          //       'How it works: The browser reads the HTML file and renders it into a visual webpage.',
+          //       'Core Structure: Understanding <!DOCTYPE html>, <html>, <head>, and <body> tags.'
+          //     ] 
+          //   },
+          // ],
+          // project: {
+          //   name: 'The "About Me" Resume',
+          //   desc: 'Build a purely structural personal resume page using every semantic HTML tag learned this week. No CSS allowed yet!',
+          //   demo: '#', code: '#'
+          // },
+          // resources: [
+          //   { name: 'Technical Thapa', url: 'https://youtu.be/5ccq_nLHneE?si=2Cgh4YNJ5M_NFiHj' },
+          //   { name: 'W3Schools HTML Tutorial', url: 'https://www.w3schools.com/html/default.asp' }
+          // ]
+        },
+      
+        'front-end03-week2': {
+          category: 'Comming soon',
+          week: '',
+            description: '',
+            breakdown: [
+              { day: '', tasks: [''] },
+              { day: '', tasks: [''] },
+            ],
+            project: {
+              name: '',
+              desc: '',
+              demo: '#', code: '#'
+            },
+            resources: [
+              { name: '', url: '#' },
+              { name: '', url: '#' }
+            ]
+          // week: 'Week 2',
+          // description: 'CSS (Cascading Style Sheets) is used to style and layout web pages — for example, to alter the font, color, size, and spacing of your content.',
+          // breakdown: [
+          //   { 
+          //     day: 'CSS Core Concepts', 
+          //     tasks: [
+          //       'Definition: CSS describes how HTML elements are to be displayed on screen.', 
+          //       'How it works: Selectors target HTML tags, and declarations (properties/values) apply the styles.',
+          //       'Three ways to add CSS: Inline, Internal, and External stylesheets.'
+          //     ] 
+          //   },
+          // ],
+          // project: {
+          //   name: 'Styled Landing Page',
+          //   desc: 'Take your HTML resume from Week 1 and transform it into a professional-looking landing page using external CSS.',
+          //   demo: '#', code: '#'
+          // },
+          // resources: [
+          //   { name: 'CSS Tricks: The Box Model', url: '#' },
+          //   { name: 'Interactive CSS Grid Guide', url: '#' }
+          // ]
+        },
+      
+        'front-end03-week3': {
+          category: 'Comming soon',
+          week: '',
+            description: '',
+            breakdown: [
+              { day: '', tasks: [''] },
+              { day: '', tasks: [''] },
+            ],
+            project: {
+              name: '',
+              desc: '',
+              demo: '#', code: '#'
+            },
+            resources: [
+              { name: '', url: '#' },
+              { name: '', url: '#' }
+            ]
+          // week: 'Week 3',
+          // description: 'Mastering modern layout techniques like Flexbox and CSS Grid to create complex, responsive web designs.',
+          // breakdown: [
+          //   { day: 'Flexbox Deep Dive', tasks: ['Parent properties: justify-content, align-items, flex-direction.', 'Child properties: flex-grow, flex-shrink.'] },
+          //   { day: 'CSS Grid Basics', tasks: ['Defining grid-template-columns and rows.', 'Grid-gap and fractional units (fr).'] },
+            
+          // ],
+          // project: {
+          //   name: 'Multi-column Dashboard',
+          //   desc: 'Build a complex admin dashboard layout that responds to different screen sizes using a mix of Flex and Grid.',
+          //   demo: '#', code: '#'
+          // },
+          // resources: [
+          //   { name: 'Flexbox Froggy Game', url: '#' },
+          //   { name: 'Grid Garden Game', url: '#' }
+          // ]
+        },
+
+        'front-end03-week4': {
+          category: 'Comming soon',
+          week: '',
+            description: '',
+            breakdown: [
+              { day: '', tasks: [''] },
+              { day: '', tasks: [''] },
+            ],
+            project: {
+              name: '',
+              desc: '',
+              demo: '#', code: '#'
+            },
+            resources: [
+              { name: '', url: '#' },
+              { name: '', url: '#' }
+            ]
+        //   week: 'Week 4',
+        //   description: 'Combining all HTML structure, CSS styling, and Responsive Design skills to build a production-ready project.',
+        //   breakdown: [
+        //     { day: 'Planning the Build', tasks: ['Wireframing your project.', 'Setting up the file structure and global CSS variables.'] },
+        //     { day: 'Component Development', tasks: ['Building a responsive navigation bar.', 'Creating reusable card components.'] },
+        //   ],
+        //   project: {
+        //     name: 'Premium Portfolio Website',
+        //     desc: 'Final Project: A full-page, multi-section personal portfolio including a Home, About, Projects, and Contact section.',
+        //     demo: '#', code: '#'
+        //   },
+        //   resources: [
+        //     { name: 'Web Dev Checklist', url: '#' },
+        //     { name: 'Frontend Mentor Challenges', url: '#' }
+        //   ]
+        },
+
+        'back-end01-week1': {
+          category: 'Comming soon',
+          week: '',
+            description: '',
+            breakdown: [
+              { day: '', tasks: [''] },
+              { day: '', tasks: [''] },
+            ],
+            project: {
+              name: '',
+              desc: '',
+              demo: '#', code: '#'
+            },
+            resources: [
+              { name: '', url: '#' },
+              { name: '', url: '#' }
+            ]
+          // week: 'Week 1',
+          // description: 'HTML (HyperText Markup Language) is the standard markup language for documents designed to be displayed in a web browser. It defines the structure and meaning of web content using "tags".',
+          // breakdown: [
+          //   { 
+          //     day: 'Introduction to HTML', 
+          //     tasks: [
+          //       'Definition: HTML is the skeleton of a webpage. It uses elements to wrap content like text, images, and links.', 
+          //       'How it works: The browser reads the HTML file and renders it into a visual webpage.',
+          //       'Core Structure: Understanding <!DOCTYPE html>, <html>, <head>, and <body> tags.'
+          //     ] 
+          //   },
+          // ],
+          // project: {
+          //   name: 'The "About Me" Resume',
+          //   desc: 'Build a purely structural personal resume page using every semantic HTML tag learned this week. No CSS allowed yet!',
+          //   demo: '#', code: '#'
+          // },
+          // resources: [
+          //   { name: 'Technical Thapa', url: 'https://youtu.be/5ccq_nLHneE?si=2Cgh4YNJ5M_NFiHj' },
+          //   { name: 'W3Schools HTML Tutorial', url: 'https://www.w3schools.com/html/default.asp' }
+          // ]
+        },
+      
+        'back-end01-week2': {
+          category: 'Comming soon',
+          week: '',
+            description: '',
+            breakdown: [
+              { day: '', tasks: [''] },
+              { day: '', tasks: [''] },
+            ],
+            project: {
+              name: '',
+              desc: '',
+              demo: '#', code: '#'
+            },
+            resources: [
+              { name: '', url: '#' },
+              { name: '', url: '#' }
+            ]
+          // week: 'Week 2',
+          // description: 'CSS (Cascading Style Sheets) is used to style and layout web pages — for example, to alter the font, color, size, and spacing of your content.',
+          // breakdown: [
+          //   { 
+          //     day: 'CSS Core Concepts', 
+          //     tasks: [
+          //       'Definition: CSS describes how HTML elements are to be displayed on screen.', 
+          //       'How it works: Selectors target HTML tags, and declarations (properties/values) apply the styles.',
+          //       'Three ways to add CSS: Inline, Internal, and External stylesheets.'
+          //     ] 
+          //   },
+          // ],
+          // project: {
+          //   name: 'Styled Landing Page',
+          //   desc: 'Take your HTML resume from Week 1 and transform it into a professional-looking landing page using external CSS.',
+          //   demo: '#', code: '#'
+          // },
+          // resources: [
+          //   { name: 'CSS Tricks: The Box Model', url: '#' },
+          //   { name: 'Interactive CSS Grid Guide', url: '#' }
+          // ]
+        },
+      
+        'back-end01-week3': {
+          category: 'Comming soon',
+          week: '',
+            description: '',
+            breakdown: [
+              { day: '', tasks: [''] },
+              { day: '', tasks: [''] },
+            ],
+            project: {
+              name: '',
+              desc: '',
+              demo: '#', code: '#'
+            },
+            resources: [
+              { name: '', url: '#' },
+              { name: '', url: '#' }
+            ]
+          // week: 'Week 3',
+          // description: 'Mastering modern layout techniques like Flexbox and CSS Grid to create complex, responsive web designs.',
+          // breakdown: [
+          //   { day: 'Flexbox Deep Dive', tasks: ['Parent properties: justify-content, align-items, flex-direction.', 'Child properties: flex-grow, flex-shrink.'] },
+          //   { day: 'CSS Grid Basics', tasks: ['Defining grid-template-columns and rows.', 'Grid-gap and fractional units (fr).'] },
+            
+          // ],
+          // project: {
+          //   name: 'Multi-column Dashboard',
+          //   desc: 'Build a complex admin dashboard layout that responds to different screen sizes using a mix of Flex and Grid.',
+          //   demo: '#', code: '#'
+          // },
+          // resources: [
+          //   { name: 'Flexbox Froggy Game', url: '#' },
+          //   { name: 'Grid Garden Game', url: '#' }
+          // ]
+        },
+
+        'back-end01-week4': {
+          category: 'Comming soon',
+          week: '',
+            description: '',
+            breakdown: [
+              { day: '', tasks: [''] },
+              { day: '', tasks: [''] },
+            ],
+            project: {
+              name: '',
+              desc: '',
+              demo: '#', code: '#'
+            },
+            resources: [
+              { name: '', url: '#' },
+              { name: '', url: '#' }
+            ]
+        //   week: 'Week 4',
+        //   description: 'Combining all HTML structure, CSS styling, and Responsive Design skills to build a production-ready project.',
+        //   breakdown: [
+        //     { day: 'Planning the Build', tasks: ['Wireframing your project.', 'Setting up the file structure and global CSS variables.'] },
+        //     { day: 'Component Development', tasks: ['Building a responsive navigation bar.', 'Creating reusable card components.'] },
+        //   ],
+        //   project: {
+        //     name: 'Premium Portfolio Website',
+        //     desc: 'Final Project: A full-page, multi-section personal portfolio including a Home, About, Projects, and Contact section.',
+        //     demo: '#', code: '#'
+        //   },
+        //   resources: [
+        //     { name: 'Web Dev Checklist', url: '#' },
+        //     { name: 'Frontend Mentor Challenges', url: '#' }
+        //   ]
+        },
+
       };
   
     // Fallback to avoid errors if a key doesn't exist

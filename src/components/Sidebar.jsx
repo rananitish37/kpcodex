@@ -24,7 +24,6 @@
                 <h1 className="text-3xl font-bold bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent mb-2">
                   KpCodex
                 </h1>
-                <h2 className="text-xl text-emerald-400 font-mono">Mentorship Syllabus</h2>
               </div>
               <nav className="space-y-6 flex-1 overflow-y-auto pr-2 custom-scrollbar">
                 {Object.entries(syllabusStructure).map(([categoryId, category]) => (
