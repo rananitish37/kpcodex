@@ -482,39 +482,44 @@ const SyllabusContent = ({ activeModule }) => {
     const week = syllabusData[activeModule] || syllabusData['front-end01-week1'];
   
     return (
-      <div className="max-w-4xl animate-in fade-in duration-500">
-        {/* Hero Header */}
-        <div className="bg-slate-900/50 backdrop-blur-xl rounded-3xl p-12 border border-slate-800 mb-12">
-          <div className="flex items-center space-x-4 mb-4">
-            <div className="w-3 h-12 bg-gradient-to-b from-emerald-400 to-emerald-600 rounded-full"></div>
+      <div className="max-w-4xl mx-auto animate-in fade-in duration-500 pb-20 lg:pb-0">
+        {/* Hero Header: Responsive padding and text */}
+        <div className="bg-slate-900/50 backdrop-blur-xl rounded-2xl md:rounded-3xl p-6 md:p-12 border border-slate-800 mb-8 md:mb-12">
+          <div className="flex items-start md:items-center space-x-4 mb-4">
+            <div className="w-2 md:w-3 h-10 md:h-12 bg-gradient-to-b from-emerald-400 to-emerald-600 rounded-full flex-shrink-0"></div>
             <div>
-              <h1 className="text-5xl font-bold bg-gradient-to-r from-emerald-400 via-cyan-400 to-purple-400 bg-clip-text text-transparent">
+              <h1 className="text-3xl md:text-5xl font-bold bg-gradient-to-r from-emerald-400 via-cyan-400 to-purple-400 bg-clip-text text-transparent break-words">
                 {week.category}
               </h1>
-              <p className="text-2xl text-emerald-400 font-mono mt-2">{week.week}</p>
+              <p className="text-xl md:text-2xl text-emerald-400 font-mono mt-1 md:mt-2">{week.week}</p>
             </div>
           </div>
-          <p className="text-xl text-slate-400 leading-relaxed max-w-3xl">
+          <p className="text-base md:text-xl text-slate-400 leading-relaxed max-w-3xl">
             {week.description}
           </p>
         </div>
   
-        <div className="grid md:grid-cols-2 gap-8">
+        {/* Weekly Content Grid: md:grid-cols-2 ensures stack on mobile */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+          
+          {/* Daily Breakdown */}
           <div className="space-y-6">
-            <h3 className="text-2xl font-bold text-cyan-400 mb-6 flex items-center space-x-3">
+            <h3 className="text-xl md:text-2xl font-bold text-cyan-400 mb-4 md:mb-6 flex items-center space-x-3">
               <span>📅</span>
               <span>Weekly Breakdown</span>
             </h3>
             <div className="space-y-4">
               {week.breakdown.map((item, i) => (
-                <div key={i} className="p-6 bg-slate-800/50 rounded-2xl border border-slate-700 hover:border-cyan-500 transition-all">
-                  <h4 className="font-bold text-emerald-400 mb-3 flex items-center space-x-2">
-                    <span className="w-6 h-6 bg-emerald-500/20 rounded-full flex items-center justify-center text-xs font-bold">{i + 1}</span>
-                    {item.day}
+                <div key={i} className="p-4 md:p-6 bg-slate-800/50 rounded-2xl border border-slate-700 hover:border-cyan-500 transition-all">
+                  <h4 className="font-bold text-emerald-400 mb-2 md:mb-3 flex items-center space-x-2">
+                    <span className="w-6 h-6 bg-emerald-500/20 rounded-full flex items-center justify-center text-xs font-bold flex-shrink-0">
+                        {i + 1}
+                    </span>
+                    <span className="truncate">{item.day}</span>
                   </h4>
-                  <ul className="space-y-2 text-slate-300">
+                  <ul className="space-y-2 text-sm md:text-base text-slate-300">
                     {item.tasks.map((task, j) => (
-                      <li key={j}>• {task}</li>
+                      <li key={j} className="leading-snug">• {task}</li>
                     ))}
                   </ul>
                 </div>
@@ -522,30 +527,41 @@ const SyllabusContent = ({ activeModule }) => {
             </div>
           </div>
 
-          <div className="space-y-6">
+          {/* Projects & Resources */}
+          <div className="space-y-8 md:space-y-6">
             <div>
-              <h3 className="text-2xl font-bold text-purple-400 mb-6 flex items-center space-x-3">
+              <h3 className="text-xl md:text-2xl font-bold text-purple-400 mb-4 md:mb-6 flex items-center space-x-3">
                 <span>💻</span>
                 <span>Project</span>
               </h3>
-              <div className="p-8 bg-gradient-to-br from-purple-500/10 to-slate-800/50 rounded-3xl border-2 border-purple-500/30">
-                <h4 className="text-xl font-bold text-purple-300 mb-4">{week.project.name}</h4>
-                <p className="text-slate-400 mb-6">{week.project.desc}</p>
-                <div className="flex space-x-3">
-                  <a href={week.project.demo} className="px-4 py-2 bg-purple-500/20 text-purple-300 rounded-full text-sm font-mono hover:bg-purple-500/40">Live Demo</a>
-                  <a href={week.project.code} className="px-4 py-2 bg-slate-700 text-slate-300 rounded-full text-sm font-mono hover:bg-slate-600">Code</a>
+              <div className="p-6 md:p-8 bg-gradient-to-br from-purple-500/10 to-slate-800/50 rounded-2xl md:rounded-3xl border-2 border-purple-500/30">
+                <h4 className="text-lg md:text-xl font-bold text-purple-300 mb-3 md:mb-4">{week.project.name}</h4>
+                <p className="text-sm md:text-base text-slate-400 mb-6">{week.project.desc}</p>
+                <div className="flex flex-wrap gap-3">
+                  <a href={week.project.demo} className="px-4 py-2 bg-purple-500/20 text-purple-300 rounded-full text-xs md:text-sm font-mono hover:bg-purple-500/40 transition-colors">
+                    Live Demo
+                  </a>
+                  <a href={week.project.code} className="px-4 py-2 bg-slate-700 text-slate-300 rounded-full text-xs md:text-sm font-mono hover:bg-slate-600 transition-colors">
+                    Code
+                  </a>
                 </div>
               </div>
             </div>
   
             <div>
-              <h3 className="text-2xl font-bold text-emerald-400 mb-6 flex items-center space-x-3">
+              <h3 className="text-xl md:text-2xl font-bold text-emerald-400 mb-4 md:mb-6 flex items-center space-x-3">
                 <span>🔗</span>
                 <span>Resources</span>
               </h3>
               <div className="space-y-3">
                 {week.resources.map((res, i) => (
-                  <a key={i} href={res.url} target="_blank" rel="noreferrer" className="block p-4 bg-emerald-500/10 border border-emerald-500/30 rounded-xl hover:bg-emerald-500/20 text-emerald-300">
+                  <a 
+                    key={i} 
+                    href={res.url} 
+                    target="_blank" 
+                    rel="noreferrer" 
+                    className="block p-4 bg-emerald-500/10 border border-emerald-500/30 rounded-xl hover:bg-emerald-500/20 text-emerald-300 text-sm md:text-base truncate"
+                  >
                     {res.name}
                   </a>
                 ))}
